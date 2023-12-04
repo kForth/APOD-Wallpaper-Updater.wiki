@@ -31,6 +31,13 @@ Functions
         str: Image URL
 
     
+`send_notification(message: str) ‑> None`
+:   Send an OS notification with preconfigured settings and a specified message.
+    
+    Args:
+        message (str): The notification message.
+
+    
 `update_apod_wallpaper(api_key: str = 'DEMO_KEY', date: datetime.datetime | None = None, notify: bool = True)`
 :   Set the desktop wallpaper to the specified APOD.
     
@@ -42,7 +49,7 @@ Functions
 Classes
 -------
 
-`ApodImg(copyright: str, date: str, explanation: str, hdurl: str, media_type: str, service_version: str, title: str, url: str)`
+`ApodImg(copyright: str = '', date: str = '', explanation: str = '', hdurl: str = '', media_type: str = '', service_version: str = '', title: str = '', url: str = '')`
 :   A class to represent a NASA APOD image reposnse
 
     ### Class variables
